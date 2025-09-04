@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  
+  <title>Frontend Mentor | Intro component with sign up form</title>
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <!-- <style>
+    .attribution { font-size: 11px; text-align: center; }
+    .attribution a { color: hsl(228, 45%, 44%); }
+  </style> -->
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main>
+    <section class="section1">
+      <h1>Learn to code by watching others</h1>
+      <p>See how experienced developers solve problems in real-time. Watching scripted tutorials is great, 
+         but understanding how developers think is invaluable. 
+       </p>
+
+    </section>
+    <section>
+      <div >
+        <p class="notice"><strong>Try it free 7 days </strong>then $20/mo. thereafter</p>
+      
+        <form action="" id="signupform">
+          <div class="form-group">
+          <input type="text" name="firstname" placeholder="First Name" id="firstName">
+          <div id="firstNameError" class="error hidden"></div>
+          <img src="./images/icon-error.svg" alt="error icon" class="error-icon hidden">
+          </div>
+
+          <div class="form-group">
+          <input type="text" name="lastname" placeholder="Last Name" id="lastName">
+          <div id="lastNameError" class="error hidden"></div>
+          <img src="./images/icon-error.svg" alt="error icon" class="error-icon hidden">
+          </div>
+
+          <div class="form-group">
+          <input type="mail" name="Email" placeholder="Email Address" id="email">
+          <div id="emailError" class="error hidden"></div>
+          <img src="./images/icon-error.svg" alt="error icon" class="error-icon hidden">
+          </div>
+
+          <div class="form-group">
+          <input type="password" name="password" placeholder="Password" id="password">
+          <div id="passwordError" class="error hidden"></div>
+          <img src="./images/icon-error.svg" alt="error icon" class="error-icon hidden">
+          </div>
+
+          <button type="submit" id="submitbtn">Claim your free trial </button>
+          <p class="terms">By clicking the button, you are agreeing to our <span>Terms and Services</span></p>
+           </div>
+        </form>
+         
+    </section>
+  </main>
+</body>
+</html>
